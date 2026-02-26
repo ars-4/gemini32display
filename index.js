@@ -17,7 +17,7 @@ app.use((req, res, next) => {
 
 app.get('/', async (req, res) => {
   try {
-    const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash-lite" });
+    const model = genAI.getGenerativeModel({ model: "gemma-3-1b-it" });
 
     const prompt = `Generate a raw JSON array of objects for an ESP32 display. 
     Return ONLY the raw JSON array. No markdown, no "json" labels. Objects should be 1-3. 
